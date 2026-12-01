@@ -1,6 +1,7 @@
 # Introduction
 
-![](.github/readme_img/simulation.png?raw=true)
+<img width="1504" height="928" alt="image" src="https://github.com/user-attachments/assets/957544ca-f8c5-450a-96c1-3067a899b980" />
+
 
 The AgentBasedProject is a desktop application simulating the development of a small community,
 built as an **agent-based simulation** in Java.
